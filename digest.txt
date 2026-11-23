@@ -1,27 +1,27 @@
-Weekly screener run -- 2026-11-16
+Weekly screener run -- 2026-11-23
 ========================================
 
-NVDA  (score 82.8, earnings 2026-11-17, price $162.85)
-  vol 41.6% | est trend 37.7%
-  - Consumer Defensive Stocks Extend Winning Streak To 6 Weeks As SPY, QQQ Rebound: TTD, CHTR, TSLA Lead Gains
-  - Dow Jones Futures Rise As Jensen Huang Mulls Nvidia Return
+BILI  (score 79.5, earnings 2026-11-24, price $10.6)
+  vol 41.0% | est trend 14.5%
+  - NetEase Sinks 9% on Q3 Revenue Miss as Game Sales Fall 8% From Last Quarter
+  - Analysts Turned Bearish on These 5 Stocks on Monday
 
-BIDU  (score 79.6, earnings 2026-11-16, price $78.14)
-  vol 39.3% | est trend 13.7%
-  - How Investors May Respond To Baidu Stock Earnings Estimate Cuts
-  - Baidu Stocks Fall 3.41% as Remote AI Chip Curbs Threaten Cloud Plans
+ZM  (score 74.0, earnings 2026-11-23, price $81.26)
+  vol 46.8% | est trend -9.9%
+  - Wall Street Brunch: Can AI Bulls Get Up Off The Canvas?
+  - Earnings Volatility Watch: Dell And 9 Other Stocks Are Priced For Swings Of 9% Or More
 
-TGT  (score 67.2, earnings 2026-11-18, price $161.45)
-  vol 31.6% | est trend 9.4%
-  - Dow Jones Futures: Techs Rise As Jensen Huang Mulls Nvidia Return
-  - Dow Jones Futures Rise; How Will Nvidia React As Jensen Huang Mulls Return?
+NIO  (score 63.3, earnings 2026-12-01, price $2.45)
+  vol 43.4% | est trend 4.8%
+  - THEi Partners with NIO to Launch New Energy Vehicle Education Centre, Securing Not-for-Sale Components to Deepen "Industry-Academia-Research-Application" Integration and Foster GBA Green Talent
+  - NIO And 2 More EV Stocks To Watch
 
-DIS  (score 64.5, earnings 2026-11-17, price $118.97)
-  vol 23.0% | est trend 14.5%
-  - Disney’s New CEO Josh D’Amaro Is Reportedly Planning Thousands of Job Cuts Ahead of Nov. 17 Earnings. Here’s What It Means for a 72-Year-Old Widow With $150,000 of Disney
-  - A $7.5 Billion Fund Bought These 3 Stocks
+DOCU  (score 58.8, earnings 2026-12-03, price $74.56)
+  vol 39.5% | est trend 9.8%
+  - What Avantis U.S. Large Cap Value ETF (AVLV) Bought: Elevance Leads on Nov. 18
+  - DocuSign (DOCU) Stock Looks Pricey Following Its New AI Contract Push
 
-BILI  (score 64.1, earnings 2026-11-24, price $13.25)
-  vol 39.2% | est trend 13.4%
-  - Bilibili (NasdaqGS:BILI) Stock Sees Modest Fair Value Cut After Mixed Analyst Commentary
-  - Beasley Broadcast Group (BBGI) Reports Q3 Loss, Beats Revenue Estimates
+ADBE  (score 51.6, earnings 2026-12-09, price $217.71)
+  vol 39.5% | est trend 18.3%
+  - Adobe (ADBE) Joins 40 Plus Groups Launching The AI Transparency Initiative
+  - New Klaviyo Holiday Email Marketing Guide for Ecommerce Stores Released Ahead of Black Friday
