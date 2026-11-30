@@ -1,27 +1,27 @@
-Weekly screener run -- 2026-11-23
+Weekly screener run -- 2026-11-30
 ========================================
 
-BILI  (score 79.5, earnings 2026-11-24, price $10.6)
-  vol 41.0% | est trend 14.5%
-  - NetEase Sinks 9% on Q3 Revenue Miss as Game Sales Fall 8% From Last Quarter
-  - Analysts Turned Bearish on These 5 Stocks on Monday
+NIO  (score 79.0, earnings 2026-12-01, price $2.85)
+  vol 46.2% | est trend 4.8%
+  - NIO Soars 16% in a Week as Chinese Stocks Rally Off the Lows. Now the Margin Has to Hold
+  - NIO And 2 Other Top EV Stocks
 
-ZM  (score 74.0, earnings 2026-11-23, price $81.26)
-  vol 46.8% | est trend -9.9%
-  - Wall Street Brunch: Can AI Bulls Get Up Off The Canvas?
-  - Earnings Volatility Watch: Dell And 9 Other Stocks Are Priced For Swings Of 9% Or More
+DOCU  (score 72.8, earnings 2026-12-03, price $80.71)
+  vol 40.3% | est trend 9.9%
+  - Dow Jones Futures Rise After Big Market Rally. Nvidia CEO Jensen Huang Heads To Congress.
+  - Dow Jones Futures: Does Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.
 
-NIO  (score 63.3, earnings 2026-12-01, price $2.45)
-  vol 43.4% | est trend 4.8%
-  - THEi Partners with NIO to Launch New Energy Vehicle Education Centre, Securing Not-for-Sale Components to Deepen "Industry-Academia-Research-Application" Integration and Foster GBA Green Talent
-  - NIO And 2 More EV Stocks To Watch
-
-DOCU  (score 58.8, earnings 2026-12-03, price $74.56)
-  vol 39.5% | est trend 9.8%
-  - What Avantis U.S. Large Cap Value ETF (AVLV) Bought: Elevance Leads on Nov. 18
-  - DocuSign (DOCU) Stock Looks Pricey Following Its New AI Contract Push
-
-ADBE  (score 51.6, earnings 2026-12-09, price $217.71)
+ADBE  (score 64.9, earnings 2026-12-09, price $234.79)
   vol 39.5% | est trend 18.3%
-  - Adobe (ADBE) Joins 40 Plus Groups Launching The AI Transparency Initiative
-  - New Klaviyo Holiday Email Marketing Guide for Ecommerce Stores Released Ahead of Black Friday
+  - The 3 Things That Would Make Me Rethink Adobe Stock
+  - Apple, Microsoft, and Google share their best Cyber Monday deals
+
+NKE  (score 48.1, earnings 2026-12-17, price $37.32)
+  vol 36.6% | est trend 28.7%
+  - 5 Big-Time Stocks Down About 70% From Their Highs. Here Is the Most Interesting One.
+  - Mastercard Among 15 Dividend Growth Companies To Announce Annual Dividend Increases In First Half Of December
+
+CCL  (score 45.4, earnings 2026-12-18, price $28.15)
+  vol 46.0% | est trend 2.8%
+  - Carnival's Comeback From Pandemic Debt Is Nearly Complete
+  - Should You Buy Carnival Stock For Its Rising Cash?
